@@ -1,0 +1,42 @@
+body{
+    background-color: bisque;
+}
+#heading1{
+    color: rgb(233, 233, 233);
+    text-align: center;
+    display: block;
+}
+#text{
+    color: black;
+}
+#headingspan{
+    background-color: rgb(193, 22, 255);
+    border-radius: 8px;
+}
+#text{
+    text-align: center;
+    display: block;
+    font-size: 1.5em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#buttons{
+    text-align: center;
+    padding: 5px 5px 5px 5px;
+}
+.button{
+    font-size: 1.5em;
+    transition: background-color 0.25s;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+
+}
+.button:hover{
+    background-color: rgb(129, 238, 238);
+
+}
+#special{
+    color: rgb(29, 236, 102);
+    font-weight: bold;
+}
